@@ -1,21 +1,3 @@
-Welcome to the Autonomous-Vehicle-Simulation-Data-Analysis wiki!
-# Wiki Setup Guide
-
-## 📚 How to Create Your GitHub Wiki
-
-### Step 1: Enable Wiki
-
-1. Go to your repository Settings
-2. Check ✅ "Wikis" in Features section
-3. Click "Create the first page"
-
-### Step 2: Recommended Wiki Pages
-
-#### 🏠 **Home Page** (Auto-created)
-
-```markdown
-# Autonomous Vehicle Simulation Wiki
-
 Welcome to the comprehensive documentation wiki for the Autonomous Vehicle Simulation package!
 
 ## 📚 Quick Links
